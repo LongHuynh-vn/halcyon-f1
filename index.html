@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#1b1d1f">
+	<meta name="description" content="Interactive studio view of the Halcyon HC-01, an original ground-effect era Formula 1 car.">
+	<title>Halcyon HC-01</title>
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c3b45'/%3E%3Cpath d='M9 23 15 9h3l6 14h-3.2L16.500 13.200 12.200 23z' fill='%23e8e2d4'/%3E%3C/svg%3E">
+</head>
+<body>
+	<canvas id="view" tabindex="0" aria-label="3D view of the Halcyon HC-01 Formula 1 car. Drag to orbit, scroll to zoom."></canvas>
+
+	<div id="mark" aria-hidden="true">
+		<svg viewBox="0 0 856 100" role="presentation"><g transform="translate(0 100) scale(1 -1) skewX(-9.65)"><path d="M0 0h20.500v41h63V0H104v100H83.500V58.500h-63V100H0zM121 0l45.500 100h25L237 0h-23.500L179 77.500 144.500 0zM254 0h88v17.500h-67.500V100H254zM384 0h75v17.500h-72a7.500 7.500 0 0 0-7.500 7.500v50a7.500 7.500 0 0 0 7.500 7.500h72V100h-75a25 25 0 0 1-25-25V25a25 25 0 0 1 25-25zM476 100h24.500l31.500-43.500L563.500 100H588l-45.750-63V0h-20.500v37zM630 0h58a25 25 0 0 1 25 25v50a25 25 0 0 1-25 25h-58a25 25 0 0 1-25-25V25a25 25 0 0 1 25-25zm3 17.500a7.500 7.500 0 0 0-7.500 7.500v50a7.500 7.500 0 0 0 7.500 7.500h52a7.500 7.500 0 0 0 7.500-7.500V25a7.500 7.500 0 0 0-7.500-7.500zM730 0h20.500v70.500L810 0h26v100h-20.500V29.500L756 100h-26z" fill="currentColor" fill-rule="evenodd"/></g></svg>
+		<span>HC-01</span>
+	</div>
+
+	<p id="hint" aria-hidden="true"></p>
+	<div id="status" role="status" hidden></div>
+
+	<nav id="tools" aria-label="View tools">
+		<button id="still" aria-pressed="false" title="Path-traced still (S)" aria-label="Path-traced still" hidden>
+			<svg viewBox="0 0 24 24"><circle class="track" cx="12" cy="12" r="8.500"/><circle class="ring" cx="12" cy="12" r="8.500" pathLength="1"/><circle class="dot" cx="12" cy="12" r="3.200"/></svg>
+		</button>
+		<button id="reset" title="Reset view (R)" aria-label="Reset view">
+			<svg viewBox="0 0 24 24"><path d="M5.200 9.200A7.600 7.600 0 1 1 4.400 13M5 4.600v4.800h4.800"/></svg>
+		</button>
+		<button id="help" aria-expanded="false" aria-controls="panel" title="Controls (?)" aria-label="Controls">
+			<svg viewBox="0 0 24 24"><path d="M9.300 9.300a2.800 2.800 0 1 1 4.300 2.400c-1 .65-1.600 1.200-1.600 2.400M12 17.300v.05"/></svg>
+		</button>
+	</nav>
+
+	<section id="panel" hidden aria-label="Controls">
+		<dl>
+			<dt>Orbit</dt><dd>Drag, or arrow keys</dd>
+			<dt>Zoom</dt><dd>Scroll or pinch</dd>
+			<dt>Pan</dt><dd>Right-drag, or two fingers</dd>
+			<dt>Look closer</dt><dd>Double-click a part</dd>
+			<dt>Reset</dt><dd><kbd>R</kbd></dd>
+			<dt data-trace>Path-traced still</dt><dd data-trace><kbd>S</kbd></dd>
+		</dl>
+		<div id="views" aria-label="Views"></div>
+	</section>
+
+	<div id="toast" role="status" hidden></div>
+
+	<div id="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+		<div class="inner">
+			<div class="line"><i id="bar"></i></div>
+			<p id="load-text">Loading 0%</p>
+			<p id="load-slow" hidden>This is taking longer than usual. If it does not move on, reload the page.</p>
+		</div>
+	</div>
+
+	<div id="error" role="alert" hidden>
+		<div class="inner">
+			<h1 id="error-title"></h1>
+			<p id="error-text"></p>
+			<button id="retry">Try again</button>
+		</div>
+	</div>
+
+	<noscript><p class="noscript">This page needs JavaScript to draw the car.</p></noscript>
+	<script type="module" src="/src/main.js"></script>
+</body>
+</html>

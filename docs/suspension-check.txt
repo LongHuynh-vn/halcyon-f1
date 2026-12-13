@@ -1,0 +1,121 @@
+front left
+  ok   upper A-arm: leg axes cross 0.4 mm from the ball joint, inboard pivots 519 mm apart
+  ok   upper fore leg enters the body, pivot 16 mm behind the panel
+  ok   upper fore leg joins the knuckle
+  ok   upper aft leg enters the body, pivot 17 mm behind the panel
+  ok   upper aft leg joins the knuckle
+  ok   upper ball pin seated in the knuckle
+  ok   upper ball pin carried by the clevis
+  ok   upper clevis joins the upright
+  ok   lower A-arm: leg axes cross 0.5 mm from the ball joint, inboard pivots 535 mm apart
+  ok   lower fore leg enters the body, pivot 17 mm behind the panel
+  ok   lower fore leg joins the knuckle
+  ok   lower aft leg enters the body, pivot 15 mm behind the panel
+  ok   lower aft leg joins the knuckle
+  ok   lower ball pin seated in the knuckle
+  ok   lower ball pin carried by the clevis
+  ok   lower clevis joins the upright
+  ok   push rod enters the body, inner joint 17 mm behind the panel
+  ok   push rod joins its rod end
+  ok   push rod end held by its bracket
+  ok   push rod bracket joins the lower arm
+  ok   link rod enters the body, inner joint 16 mm behind the panel
+  ok   link rod joins its rod end
+  ok   link rod end held by its bracket
+  ok   track rod bracket joins the upright
+  ok   upright carries the hub and brake
+  ok   hub centre lies on the wheel axis
+  ok   links clear each other, closest 37 mm (lower_fore, link_rod)
+  ok   links clear the wheel, closest 89 mm
+
+front right
+  ok   upper A-arm: leg axes cross 0.4 mm from the ball joint, inboard pivots 519 mm apart
+  ok   upper fore leg enters the body, pivot 16 mm behind the panel
+  ok   upper fore leg joins the knuckle
+  ok   upper aft leg enters the body, pivot 17 mm behind the panel
+  ok   upper aft leg joins the knuckle
+  ok   upper ball pin seated in the knuckle
+  ok   upper ball pin carried by the clevis
+  ok   upper clevis joins the upright
+  ok   lower A-arm: leg axes cross 0.5 mm from the ball joint, inboard pivots 535 mm apart
+  ok   lower fore leg enters the body, pivot 17 mm behind the panel
+  ok   lower fore leg joins the knuckle
+  ok   lower aft leg enters the body, pivot 15 mm behind the panel
+  ok   lower aft leg joins the knuckle
+  ok   lower ball pin seated in the knuckle
+  ok   lower ball pin carried by the clevis
+  ok   lower clevis joins the upright
+  ok   push rod enters the body, inner joint 17 mm behind the panel
+  ok   push rod joins its rod end
+  ok   push rod end held by its bracket
+  ok   push rod bracket joins the lower arm
+  ok   link rod enters the body, inner joint 16 mm behind the panel
+  ok   link rod joins its rod end
+  ok   link rod end held by its bracket
+  ok   track rod bracket joins the upright
+  ok   upright carries the hub and brake
+  ok   hub centre lies on the wheel axis
+  ok   links clear each other, closest 37 mm (lower_fore, link_rod)
+  ok   links clear the wheel, closest 89 mm
+
+rear left
+  ok   upper A-arm: leg axes cross 0.4 mm from the ball joint, inboard pivots 432 mm apart
+  ok   upper fore leg enters the body, pivot 15 mm behind the panel
+  ok   upper fore leg joins the knuckle
+  ok   upper aft leg enters the body, pivot 16 mm behind the panel
+  ok   upper aft leg joins the knuckle
+  ok   upper ball pin seated in the knuckle
+  ok   upper ball pin carried by the clevis
+  ok   upper clevis joins the upright
+  ok   lower A-arm: leg axes cross 0.5 mm from the ball joint, inboard pivots 561 mm apart
+  ok   lower fore leg enters the body, pivot 126 mm behind the panel
+  ok   lower fore leg joins the knuckle
+  ok   lower aft leg enters the body, pivot 16 mm behind the panel
+  ok   lower aft leg joins the knuckle
+  ok   lower ball pin seated in the knuckle
+  ok   lower ball pin carried by the clevis
+  ok   lower clevis joins the upright
+  ok   push rod enters the body, inner joint 17 mm behind the panel
+  ok   push rod joins its rod end
+  ok   push rod end held by its bracket
+  ok   push rod bracket joins the lower arm
+  ok   link rod enters the body, inner joint 16 mm behind the panel
+  ok   link rod joins its rod end
+  ok   link rod end held by its bracket
+  ok   toe link bracket joins the upright
+  ok   upright carries the hub and brake
+  ok   hub centre lies on the wheel axis
+  ok   links clear each other, closest 12 mm (push_rod, drive_shaft)
+  ok   links clear the wheel, closest 94 mm
+
+rear right
+  ok   upper A-arm: leg axes cross 0.4 mm from the ball joint, inboard pivots 432 mm apart
+  ok   upper fore leg enters the body, pivot 15 mm behind the panel
+  ok   upper fore leg joins the knuckle
+  ok   upper aft leg enters the body, pivot 16 mm behind the panel
+  ok   upper aft leg joins the knuckle
+  ok   upper ball pin seated in the knuckle
+  ok   upper ball pin carried by the clevis
+  ok   upper clevis joins the upright
+  ok   lower A-arm: leg axes cross 0.5 mm from the ball joint, inboard pivots 561 mm apart
+  ok   lower fore leg enters the body, pivot 126 mm behind the panel
+  ok   lower fore leg joins the knuckle
+  ok   lower aft leg enters the body, pivot 16 mm behind the panel
+  ok   lower aft leg joins the knuckle
+  ok   lower ball pin seated in the knuckle
+  ok   lower ball pin carried by the clevis
+  ok   lower clevis joins the upright
+  ok   push rod enters the body, inner joint 17 mm behind the panel
+  ok   push rod joins its rod end
+  ok   push rod end held by its bracket
+  ok   push rod bracket joins the lower arm
+  ok   link rod enters the body, inner joint 16 mm behind the panel
+  ok   link rod joins its rod end
+  ok   link rod end held by its bracket
+  ok   toe link bracket joins the upright
+  ok   upright carries the hub and brake
+  ok   hub centre lies on the wheel axis
+  ok   links clear each other, closest 12 mm (push_rod, drive_shaft)
+  ok   links clear the wheel, closest 94 mm
+
+all joints connect

@@ -1,0 +1,2 @@
+1182 connected pieces, 893050 faces
+every piece is joined to the car
